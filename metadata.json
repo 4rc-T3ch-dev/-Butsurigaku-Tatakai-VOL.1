@@ -1,0 +1,6 @@
+{
+  "name": "Gravity vs. Spacetime",
+  "description": "An anime cel-shaded 3D isometric arcade physics duel where Isaac Newton and Albert Einstein drift and clash across a cozy alpine mountain town.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

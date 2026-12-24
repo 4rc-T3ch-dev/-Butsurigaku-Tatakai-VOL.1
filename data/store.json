@@ -1,0 +1,94 @@
+{
+  "players": {
+    "principia_1687": {
+      "username": "Principia_1687",
+      "character": "newton",
+      "highScore": 4280,
+      "points": 620,
+      "wins": 6,
+      "matches": 8,
+      "maxCombo": 5,
+      "bestRound": 4,
+      "upgrades": {
+        "force": 3,
+        "momentum": 2,
+        "dilation": 1,
+        "potential": 2,
+        "relativity": 2
+      },
+      "updatedAt": "2026-12-20T10:15:00.000Z"
+    },
+    "relativity_1905": {
+      "username": "Relativity_1905",
+      "character": "einstein",
+      "highScore": 3940,
+      "points": 540,
+      "wins": 5,
+      "matches": 7,
+      "maxCombo": 5,
+      "bestRound": 4,
+      "upgrades": {
+        "force": 2,
+        "momentum": 3,
+        "dilation": 3,
+        "potential": 1,
+        "relativity": 2
+      },
+      "updatedAt": "2026-12-21T14:40:00.000Z"
+    },
+    "emmynoether": {
+      "username": "EmmyNoether",
+      "character": "einstein",
+      "highScore": 3120,
+      "points": 380,
+      "wins": 4,
+      "matches": 6,
+      "maxCombo": 4,
+      "bestRound": 3,
+      "upgrades": {
+        "force": 2,
+        "momentum": 2,
+        "dilation": 2,
+        "potential": 1,
+        "relativity": 1
+      },
+      "updatedAt": "2026-12-22T09:20:00.000Z"
+    },
+    "euler_drift": {
+      "username": "Euler_Drift",
+      "character": "newton",
+      "highScore": 2490,
+      "points": 260,
+      "wins": 3,
+      "matches": 5,
+      "maxCombo": 4,
+      "bestRound": 3,
+      "upgrades": {
+        "force": 1,
+        "momentum": 2,
+        "dilation": 1,
+        "potential": 1,
+        "relativity": 1
+      },
+      "updatedAt": "2026-12-22T18:05:00.000Z"
+    },
+    "mariecurielab": {
+      "username": "MarieCurieLab",
+      "character": "einstein",
+      "highScore": 1850,
+      "points": 180,
+      "wins": 2,
+      "matches": 4,
+      "maxCombo": 3,
+      "bestRound": 2,
+      "upgrades": {
+        "force": 1,
+        "momentum": 1,
+        "dilation": 1,
+        "potential": 1,
+        "relativity": 0
+      },
+      "updatedAt": "2026-12-23T12:10:00.000Z"
+    }
+  }
+}

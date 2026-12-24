@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #14101a;
+    color: #f4f1ea;
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-anime {
+  font-family: 'Bangers', 'Barlow Condensed', sans-serif;
+  letter-spacing: 0.055em;
+}
+
+.font-hud {
+  font-family: 'Barlow Condensed', 'Space Grotesk', sans-serif;
+}
+
+.ink-stroke {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3.5px #14101a;
+  text-shadow: 0 4px 0 #14101a;
+}
+
+.ink-stroke-sm {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2px #14101a;
+  text-shadow: 0 2px 0 #14101a;
+}
+
+.slash-plate {
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+}
+
+.slash-plate-sm {
+  clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+}
+
+.anime-panel {
+  background: rgba(16, 13, 24, 0.9);
+  border: 2px solid #d9a441;
+  box-shadow: 0 6px 0 rgba(10, 8, 16, 0.85);
+}
+
+.anime-panel-dark {
+  background: rgba(16, 13, 24, 0.92);
+  border: 2px solid #3c3654;
+  box-shadow: 4px 4px 0 rgba(8, 6, 14, 0.9);
+}
+
+.anime-btn {
+  border: 2px solid #14101a;
+  box-shadow: 3px 3px 0 #09070e;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.1s ease;
+}
+
+.anime-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #09070e;
+  filter: brightness(1.08);
+}
+
+.anime-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #09070e;
+}
+
+.anime-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@keyframes slashCallout {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 10px) scale(0.72) skewX(-12deg);
+  }
+  12% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1.08) skewX(-10deg);
+  }
+  78% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1.0) skewX(-10deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -14px) scale(0.95) skewX(-10deg);
+  }
+}
+
+.animate-callout {
+  animation: slashCallout 1.25s cubic-bezier(0.18, 0.9, 0.25, 1) forwards;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

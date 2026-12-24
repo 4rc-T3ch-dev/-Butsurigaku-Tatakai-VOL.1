@@ -1,0 +1,83 @@
+{
+  "gameTitle": "Gravity vs. Spacetime",
+  "version": "1.0.0",
+  "genre": "2.5D Anime Physics Fighting Game",
+  "artStyle": "Cel-shaded anime, heavy ink linework, radial speed lines, kinetic comic callouts",
+  "resolution": {
+    "width": 1280,
+    "height": 720,
+    "aspectRatio": "16:9"
+  },
+  "characters": [
+    {
+      "id": "newton",
+      "name": "Isaac Newton",
+      "title": "Master of Classical Mechanics",
+      "hp": 1050,
+      "speed": 1.0,
+      "weight": 1.2,
+      "palette": {
+        "primary": "#1E1A2B",
+        "secondary": "#D9A441",
+        "energy": "#FF7A18",
+        "accent": "#D63838"
+      },
+      "moves": [
+        "Inertia Lock",
+        "Infinite Acceleration",
+        "Action & Reaction",
+        "Momentum Transfer",
+        "Gravity Collapse",
+        "Binary Stars"
+      ]
+    },
+    {
+      "id": "einstein",
+      "name": "Albert Einstein",
+      "title": "Architect of Spacetime",
+      "hp": 950,
+      "speed": 1.18,
+      "weight": 0.9,
+      "palette": {
+        "primary": "#4A4E59",
+        "secondary": "#E4E7EC",
+        "energy": "#2BE4FF",
+        "accent": "#5B2EFF"
+      },
+      "moves": [
+        "Relative Step",
+        "Time Dilation",
+        "Lorentz Contraction",
+        "Photon Deflect",
+        "Gravitational Time Freeze",
+        "Spacetime Warp"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "colonnade",
+      "name": "Classical Colonnade Courtyard",
+      "width": 1600,
+      "hazard": "Destructible Benches"
+    },
+    {
+      "id": "station",
+      "name": "Victorian Grand Train Station",
+      "width": 1800,
+      "hazard": "Speeding Steam Freight Train"
+    },
+    {
+      "id": "viaduct",
+      "name": "Oceanic Stone Viaduct",
+      "width": 2000,
+      "hazard": "Reactive Ocean Spray"
+    },
+    {
+      "id": "sundial",
+      "name": "Gravitational Sundial Platform",
+      "width": 1500,
+      "hazard": "Rotating Time Vortex"
+    }
+  ]
+}
