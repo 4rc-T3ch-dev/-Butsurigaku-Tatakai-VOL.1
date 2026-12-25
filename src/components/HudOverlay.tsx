@@ -1,6 +1,6 @@
 import { Pause, Volume2, VolumeX } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import type { HudSnapshot } from '../game/engine';
+import type { HudSnapshot } from '../game/animeEngine';
 import { CHARACTERS, MOVES, type MoveSlot } from '../game/rules';
 
 interface HudOverlayProps {
@@ -46,10 +46,7 @@ export function HudOverlay({
     <div className="pointer-events-none fixed inset-0 z-10 flex flex-col justify-between p-3 sm:p-4 overflow-hidden">
       {/* Crisp Anime Impact Flash Frame on Heavy Hits & Ultimates (behind HUD & callouts) */}
       {hud.impactFlash && (
-        <div
-          className="fixed inset-0 z-0 bg-white/42"
-          style={{ mixBlendMode: 'screen' }}
-        />
+        <div className="fixed inset-0 z-0 bg-white/35" />
       )}
 
       {/* Radial Modern Anime Speed Lines Overlay */}
@@ -232,9 +229,9 @@ export function HudOverlay({
               <div className="font-hud mb-0.5 border-b border-[#d9a441]/40 pb-0.5 text-[10px] font-extrabold uppercase tracking-widest text-[#d9a441]">
                 Controls
               </div>
-              <div className="grid grid-cols-[54px_1fr] gap-x-1 gap-y-0.5 font-hud text-[10.5px]">
-                <kbd className="font-extrabold text-[#2be4ff]">WASD</kbd>
-                <span>Move · Mouse Aim</span>
+              <div className="grid grid-cols-[58px_1fr] gap-x-1.5 gap-y-0.5 font-hud text-[10.5px]">
+                <kbd className="font-extrabold text-[#2be4ff] whitespace-nowrap">A/D · W</kbd>
+                <span>Move · Jump</span>
                 <kbd className="font-extrabold text-[#ff7a18]">LMB / J</kbd>
                 <span>Melee Combo</span>
                 <kbd className="font-extrabold text-[#ff7a18]">RMB / L</kbd>

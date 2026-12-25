@@ -220,7 +220,7 @@ export function TitleOverlay({
         </div>
 
         <p className="font-hud rounded bg-[#0c0914]/88 px-3 py-0.5 text-[11px] font-bold tracking-widest uppercase text-[#e4e7ec]">
-          WASD Move · Mouse Aim · LMB/J Melee Combo · RMB/L Heavy Law · Q/U EX · F/K Pull · E/I Ultimate · Space Flash Step · Shift Guard
+          A/D Move · W Jump · Mouse Aim · LMB/J Melee Combo · RMB/L Heavy Law · Q/U EX · F/K Pull · E/I Ultimate · Space Flash Step · Shift Guard
         </p>
       </div>
     </div>

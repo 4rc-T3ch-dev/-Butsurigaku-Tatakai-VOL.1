@@ -8,7 +8,7 @@ import { fetchLeaderboard, purchaseUpgrade, submitScore, syncProfile } from './a
 import { HudOverlay } from './components/HudOverlay';
 import { LeaderboardModal, StatusModal, UpgradesModal } from './components/Modals';
 import { TitleOverlay } from './components/TitleOverlay';
-import { AnimeFighterEngine, type HudSnapshot } from './game/engine';
+import { AnimeFighterEngine, type HudSnapshot } from './game/animeEngine';
 import {
   DEFAULT_UPGRADES,
   ROUND_TIME_SECONDS,
@@ -42,7 +42,7 @@ const INITIAL_HUD: HudSnapshot = {
   callout: null,
   playerChar: 'newton',
   rivalChar: 'einstein',
-  stageId: 'sundial',
+  stageId: 'colonnade',
   muted: false,
   impactFlash: false,
   speedLines: 0,
@@ -73,9 +73,9 @@ export default function App() {
     try {
       const s = localStorage.getItem(STORAGE_STAGE_KEY);
       if (s === 'colonnade' || s === 'station' || s === 'viaduct' || s === 'sundial') return s;
-      return 'sundial';
+      return 'colonnade';
     } catch {
-      return 'sundial';
+      return 'colonnade';
     }
   });
 

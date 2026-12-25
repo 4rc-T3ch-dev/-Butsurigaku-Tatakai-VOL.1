@@ -89,6 +89,24 @@
         "relativity": 0
       },
       "updatedAt": "2026-12-23T12:10:00.000Z"
+    },
+    "stark": {
+      "username": "Stark",
+      "character": "einstein",
+      "highScore": 0,
+      "points": 180,
+      "wins": 0,
+      "matches": 0,
+      "maxCombo": 1,
+      "bestRound": 1,
+      "upgrades": {
+        "force": 0,
+        "momentum": 0,
+        "dilation": 0,
+        "potential": 0,
+        "relativity": 0
+      },
+      "updatedAt": "2026-12-24T17:35:49.854Z"
     }
   }
 }
